@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#071018;font-family:Georgia,'Times New Roman',serif;color:#f3e9d2}
+#stage{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;background:radial-gradient(1200px 600px at 50% 0%,#14324a 0%,#071018 62%)}
+#game{width:min(1280px,98vw);height:auto;aspect-ratio:16/9;border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.65),0 0 0 1px rgba(243,233,210,.18);background:#0b2236;cursor:pointer}
+#hint{font-size:15px;letter-spacing:.02em;color:#cdbf9f;text-align:center}
+#hint b{color:#ffd98a}
